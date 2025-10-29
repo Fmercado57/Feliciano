@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Diagramas de Acordes de Guitarra",
+  "description": "Una aplicación web que muestra diagramas de acordes de guitarra para varios tipos de acordes en la tonalidad de Do, actuando como un profesor de guitarra virtual.",
+  "requestFramePermissions": []
+}
